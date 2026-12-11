@@ -163,7 +163,7 @@ See also: [TypeScript types for config object](https://github.com/adonisjs/mail/
 :::disclosure{title="Mailgun config"}
 <br />
 
-The following configuration options are sent to the Mailgun's [`/messages.mime`](https://documentation.mailgun.com/en/latest/api-sending.html#sending) API endpoint.
+The following configuration options are sent to the Mailgun's [`/messages.mime`](https://documentation.mailgun.com/docs/mailgun/api-reference/send/mailgun/messages/post-v3--domain-name--messages-mime) API endpoint.
 
 ```ts
 {
@@ -202,7 +202,7 @@ The following configuration options are sent to the Mailgun's [`/messages.mime`]
 :::disclosure{title="SMTP config"}
 <br />
 
-The following configuration options are forwarded to Nodemailer as it is. So please check the [Nodemailer documentation](https://nodemailer.com/smtp/) as well.
+The following configuration options are forwarded to Nodemailer as it is. So please check the [Nodemailer documentation](https://nodemailer.com/smtp) as well.
 
 ```ts
 {
@@ -236,7 +236,7 @@ The following configuration options are forwarded to Nodemailer as it is. So ple
 :::disclosure{title="SES config"}
 <br />
 
-The following configuration options are forwarded to Nodemailer as it is. So please check the [Nodemailer documentation](https://nodemailer.com/transports/ses/) as well.
+The following configuration options are forwarded to Nodemailer as it is. So please check the [Nodemailer documentation](https://nodemailer.com/transports/ses) as well.
 
 Make sure to install the `@aws-sdk/client-ses` package to use the SES transport.
 
@@ -899,7 +899,7 @@ message.preparedHeader(
 ```
 
 ### Defining `List` headers
-The message class includes helper methods to define complex headers like [List-Unsubscribe](https://sendgrid.com/en-us/blog/list-unsubscribe) or [List-Help](https://support.optimizely.com/hc/en-us/articles/4413200569997-Setting-up-the-List-Help-header#heading-2) with ease. You can learn about the encoding rules for `List` headers on the [nodemailer website](https://nodemailer.com/message/list-headers/).
+The message class includes helper methods to define complex headers like [List-Unsubscribe](https://sendgrid.com/en-us/blog/list-unsubscribe) or [List-Help](https://support.optimizely.com/hc/en-us/articles/4413200569997-Setting-up-the-List-Help-header#heading-2) with ease. You can learn about the encoding rules for `List` headers on the [nodemailer website](https://nodemailer.com/message/list-headers).
 
 ```ts
 message.listHelp('admin@example.com?subject=help')
@@ -1317,7 +1317,7 @@ if (email) {
 
 ## Creating custom transports
 
-AdonisJS Mail transports are built on top of [Nodemailer transports](https://nodemailer.com/plugins/create/#transports); therefore, you must create/use a nodemailer transport before you can register it with the Mail package.
+AdonisJS Mail transports are built on top of [Nodemailer transports](https://nodemailer.com/plugins/create#transports); therefore, you must create/use a nodemailer transport before you can register it with the Mail package.
 
 In this guide, we will wrap the [nodemailer-postmark-transport](https://www.npmjs.com/package/nodemailer-postmark-transport) to an AdonisJS Mail transport.
 

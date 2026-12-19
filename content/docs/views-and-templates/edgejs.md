@@ -33,6 +33,19 @@ node ace add edge
     }
     ```
 
+3. Adds the `metaFiles` entry for the `resources/views/**/*.edge` pattern inside the `adonisrc.ts` file, so the templates are copied to the `build` folder during the production build.
+
+    ```ts
+    {
+      metaFiles: [
+        {
+          pattern: 'resources/views/**/*.edge',
+          reloadServer: false
+        }
+      ]
+    }
+    ```
+
 :::
 
 ## Rendering your first template
